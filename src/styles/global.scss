@@ -134,6 +134,11 @@ $accordion-button-active-bg: var(--#{$prefix}accordion-bg);
   @extend .p-3;
 }
 
+.markdown img {
+  max-width: 100%;
+  height: auto;
+}
+
 .docs-main {
   display: grid;
   grid-template-areas:
